@@ -1,0 +1,41 @@
+{
+  "source": "notices_official",
+  "run_id": "20261130T190809Z",
+  "sealed_at": "2026-11-30T19:08:24+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "detail/e9c54fc8a4533a4f0ea8979a7253ce281d8e.json",
+      "url": "https://www.nikke-kr.com/newsdetail.html?content_id=e9c54fc8a4533a4f0ea8979a7253ce281d8e",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "sha256": "b099918fef6bac05ebb1e79466effb1110e51082501f24adb29631ce49c915a7",
+      "bytes": 61381,
+      "fetched_at": "2026-11-30T19:08:24+00:00",
+      "meta": {
+        "content_id": "e9c54fc8a4533a4f0ea8979a7253ce281d8e",
+        "title": "12월 3일 업데이트 사전 공지",
+        "pub_timestamp": "1796027603",
+        "columns": [
+          "NOTICE"
+        ],
+        "digest": "adf1b397af2cc835cc3cf2078f7d76c5ab4fe188ff661d307dee06b77f402d9d"
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://na-community.playerinfinite.com/api/gpts.information_feeds_svr.InformationFeedsSvr",
+    "game_id": "16",
+    "language": "ko",
+    "primary_label_id": 309,
+    "secondary_label_ids": {
+      "NOTICE": 892,
+      "NEWS": 496
+    },
+    "listed": 300,
+    "fetched": 15,
+    "written": 1,
+    "full": false,
+    "notes": []
+  }
+}

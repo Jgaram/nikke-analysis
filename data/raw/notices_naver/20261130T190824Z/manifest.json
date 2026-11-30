@@ -1,0 +1,31 @@
+{
+  "source": "notices_naver",
+  "run_id": "20261130T190824Z",
+  "sealed_at": "2026-11-30T19:08:26+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "feed/8526595.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8526595",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "eb7989f31e3aeb6a7a1bd0c660cf0b5950ca3d5bca9577ca32c4f6f8c609f001",
+      "bytes": 13199,
+      "fetched_at": "2026-11-30T19:08:26+00:00",
+      "meta": {
+        "feed_id": "8526595",
+        "title": "4분기 크리에이터 프로그램 안내",
+        "created": "20261130150034",
+        "updated": "20261130150034",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 1,
+    "full": false
+  }
+}

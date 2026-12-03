@@ -1,0 +1,47 @@
+{
+  "source": "notices_naver",
+  "run_id": "20261203T071315Z",
+  "sealed_at": "2026-12-03T07:13:18+00:00",
+  "entry_count": 2,
+  "entries": [
+    {
+      "filename": "feed/8537530.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8537530",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "6c601be2b8c64b1ae2147fce79ef385c6b664aaf69775eb34031de3c7866ab4a",
+      "bytes": 11594,
+      "fetched_at": "2026-12-03T07:13:18+00:00",
+      "meta": {
+        "feed_id": "8537530",
+        "title": "<승리의 여신: 니케> AGF 2026까지 앞으로 1일!",
+        "created": "20261203103028",
+        "updated": "20261203103028",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8535607.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8535607",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "90fc83248c7d88cff99ad3c39a589854a09a23f186f5789b58e57c301ab662ac",
+      "bytes": 11158,
+      "fetched_at": "2026-12-03T07:13:18+00:00",
+      "meta": {
+        "feed_id": "8535607",
+        "title": "신규 기능 안내 「생일 설정」",
+        "created": "20261202190033",
+        "updated": "20261202190033",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 2,
+    "full": false
+  }
+}

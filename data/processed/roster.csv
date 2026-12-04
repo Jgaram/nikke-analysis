@@ -14,6 +14,7 @@ unit_id,name_en,name_ko,name_ja,rarity,burst,element,extra_elements,treasure_ele
 030,Poli,폴리,ポリ,SSR,II,Water,,,Elysion,Defender,Shotgun,A.C.P.U.,0,Poli,,,,2022-04-11,2022-11-04,,launch,medium,2025-07-17T00:00:00+09:00,1,1,1
 032,Miranda,미란다,ミランダ,SSR,I,Fire,,,Elysion,Supporter,Sub Machine Gun,A.C.P.U.,0,Miranda,,,,2022-04-11,2022-11-04,,launch,medium,2025-01-16T00:00:00+09:00,1,1,1
 033,Quiry,키리,キリ,SSR,III,Wind,,,Elysion,Supporter,Rocket Launcher,A.C.P.U.,0,Quiry,,,,2023-10-19,2023-10-19,2023-10-19T00:00:00+09:00,patchnote,high,,1,1,1
+034,Quiry: Blind Rudolph,키리 : 블라인드 루돌프,キリ：ブラインドルドルフ,SSR,III,Wind,,,Elysion,Attacker,Machine Gun,A.C.P.U.,1,Quiry,,,,,2026-12-10,2026-12-10T05:00:00+09:00,patchnote,high,,1,0,1
 040,D,D,D,SSR,III,Wind,,,Elysion,Attacker,Sub Machine Gun,Perilous Siege,0,D,,,,2023-04-13,2023-04-13,2023-04-13T00:00:00+09:00,patchnote,high,,1,1,1
 041,K,K,K,SSR,III,Electric,,,Elysion,Attacker,Sub Machine Gun,Perilous Siege,0,K,,,,2025-05-29,2025-05-29,2025-05-29T00:00:00+09:00,patchnote,high,,1,1,1
 043,D: Killer Wife,D : 킬러 와이프,D：キラーワイフ,SSR,I,Fire,,,Elysion,Supporter,Sniper Rifle,Perilous Siege,1,D,,,,2024-03-07,2024-03-07,2024-03-07T00:00:00+09:00,patchnote,high,,1,1,1
@@ -166,6 +167,7 @@ unit_id,name_en,name_ko,name_ja,rarity,burst,element,extra_elements,treasure_ele
 515,Cinderella: Crystal Wave,신데렐라 : 크리스탈 웨이브,シンデレラ：クリスタルウェーブ,SSR,III,Iron,,,Pilgrim,Attacker,Machine Gun,Old Tales,1,Cinderella,,,,2026-07-02,2026-07-02,2026-07-02T00:00:00+09:00,patchnote,high,,1,1,1
 520,Bready,브래디,ブレッディ,SSR,III,Water,,,Tetra Line,Attacker,Sniper Rifle,Cooking Oil,0,Bready,,,,2025-03-27,2025-03-27,2025-03-27T00:00:00+09:00,patchnote,high,,1,1,1
 521,Crust,크러스트,クラスト,SSR,II,Water,,,Tetra Line,Supporter,Rocket Launcher,Cooking Oil,0,Crust,,,,2025-04-10,2025-04-10,2025-04-10T00:00:00+09:00,patchnote,high,,1,1,1
+522,Bready: Santa Stollen,브래디 : 산타 슈톨렌,ブレッディ：サンタシュトーレン,SSR,II,Wind,,,Tetra Line,Attacker,Sniper Rifle,Cooking Oil,1,Bready,,,,,2026-12-03,2026-12-03T00:00:00+09:00,patchnote,high,,1,0,1
 530,Sky,스카이,スカイ,SSR,I,Iron,,,Elysion,Supporter,Sniper Rifle,Over the Horizon,0,Sky,,,,,2026-11-19,2026-11-19T00:00:00+09:00,patchnote,high,,1,0,1
 532,Sora,소라,ソラ,SSR,I,Wind,,,Elysion,Supporter,Rocket Launcher,Over the Horizon,0,Sora,,,,2025-07-03,2025-07-03,2025-07-03T00:00:00+09:00,patchnote,high,,1,1,1
 550,Bay,베이,ベイ,SSR,II,Fire,,,Tetra Line,Defender,Rocket Launcher,Rewind,0,Bay,,,,2024-04-11,2024-04-11,2024-04-11T00:00:00+09:00,patchnote,high,2025-07-17T00:00:00+09:00,1,1,1

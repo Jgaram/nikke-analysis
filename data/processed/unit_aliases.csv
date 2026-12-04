@@ -65,6 +65,12 @@ unit_id,alias,language,kind
 033,Quiry,en,full
 033,키리,ko,full
 033,キリ,ja,full
+034,Quiry: Blind Rudolph,en,full
+034,Blind Rudolph,en,variant_suffix
+034,키리 : 블라인드 루돌프,ko,full
+034,블라인드 루돌프,ko,variant_suffix
+034,キリ：ブラインドルドルフ,ja,full
+034,ブラインドルドルフ,ja,variant_suffix
 040,D,en,full
 040,D,ko,full
 040,D,ja,full
@@ -645,6 +651,12 @@ unit_id,alias,language,kind
 521,Crust,en,full
 521,크러스트,ko,full
 521,クラスト,ja,full
+522,Bready: Santa Stollen,en,full
+522,Santa Stollen,en,variant_suffix
+522,브래디 : 산타 슈톨렌,ko,full
+522,산타 슈톨렌,ko,variant_suffix
+522,ブレッディ：サンタシュトーレン,ja,full
+522,サンタシュトーレン,ja,variant_suffix
 530,Sky,en,full
 530,스카이,ko,full
 530,スカイ,ja,full

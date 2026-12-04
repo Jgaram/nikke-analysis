@@ -1,0 +1,95 @@
+{
+  "source": "notices_official",
+  "run_id": "20261204T144922Z",
+  "sealed_at": "2026-12-04T14:49:39+00:00",
+  "entry_count": 4,
+  "entries": [
+    {
+      "filename": "detail/57e20ebaa44aba4164a8348ae90de7e66167.json",
+      "url": "https://www.nikke-kr.com/newsdetail.html?content_id=57e20ebaa44aba4164a8348ae90de7e66167",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "sha256": "f900433923d6f3f2259fba5b52e56ffa3633459ef8b51e2da2c68e4a70bfc18d",
+      "bytes": 9594,
+      "fetched_at": "2026-12-04T14:49:32+00:00",
+      "meta": {
+        "content_id": "57e20ebaa44aba4164a8348ae90de7e66167",
+        "title": "11월 19일 알려진 이슈 안내(12월 3일 공지 수정)\u0005",
+        "pub_timestamp": "1795068116",
+        "columns": [
+          "NOTICE"
+        ],
+        "digest": "733ba910da4b7acae51c30a765a97cfa84b96578f23fd595d40a6c63e2910b34"
+      }
+    },
+    {
+      "filename": "detail/e9c54fc8a4533a4f0ea8979a7253ce281d8e.json",
+      "url": "https://www.nikke-kr.com/newsdetail.html?content_id=e9c54fc8a4533a4f0ea8979a7253ce281d8e",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "sha256": "e0ccebcadd936ef2ffb8bec0be00380385d74bc4bf355c8ed0d67d103aa87429",
+      "bytes": 61112,
+      "fetched_at": "2026-12-04T14:49:37+00:00",
+      "meta": {
+        "content_id": "e9c54fc8a4533a4f0ea8979a7253ce281d8e",
+        "title": "12월 3일 업데이트 공지",
+        "pub_timestamp": "1796027603",
+        "columns": [
+          "NOTICE"
+        ],
+        "digest": "bde7f1f6bb6f97e91b7c2455559b87d5c78fe8d19055a7480d51596b215757bc"
+      }
+    },
+    {
+      "filename": "detail/ed284f11afac4a42bfa9508adf12d54163bf.json",
+      "url": "https://www.nikke-kr.com/newsdetail.html?content_id=ed284f11afac4a42bfa9508adf12d54163bf",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "sha256": "9ab479a2f3f22ae629ef748b9a5119c42bf6422da6d7bb8c5080c8715a3f16eb",
+      "bytes": 22983,
+      "fetched_at": "2026-12-04T14:49:38+00:00",
+      "meta": {
+        "content_id": "ed284f11afac4a42bfa9508adf12d54163bf",
+        "title": "12월 3일 업데이트 개선사항",
+        "pub_timestamp": "1796288183",
+        "columns": [
+          "NOTICE"
+        ],
+        "digest": "59965c95bce578a6d3ee6c4530183782e940f8baa921289291c0ecf63a668e6b"
+      }
+    },
+    {
+      "filename": "detail/1fee7c60a1736a4f5aabb3ea4f112c4f78b9.json",
+      "url": "https://www.nikke-kr.com/newsdetail.html?content_id=1fee7c60a1736a4f5aabb3ea4f112c4f78b9",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "sha256": "63828c01d1c022c37e31694497750321be484b0cd26c77c46c05b79cb963aa78",
+      "bytes": 5945,
+      "fetched_at": "2026-12-04T14:49:39+00:00",
+      "meta": {
+        "content_id": "1fee7c60a1736a4f5aabb3ea4f112c4f78b9",
+        "title": "12월 3일 알려진 이슈 안내(12월 3일 공지 수정)",
+        "pub_timestamp": "1796288256",
+        "columns": [
+          "NOTICE"
+        ],
+        "digest": "b8ed3dd3e82403f655b0914dfcca57a0a197164341ec05fecb813b23248ed9b3"
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://na-community.playerinfinite.com/api/gpts.information_feeds_svr.InformationFeedsSvr",
+    "game_id": "16",
+    "language": "ko",
+    "primary_label_id": 309,
+    "secondary_label_ids": {
+      "NOTICE": 892,
+      "NEWS": 496
+    },
+    "listed": 302,
+    "fetched": 17,
+    "written": 4,
+    "full": false,
+    "notes": []
+  }
+}

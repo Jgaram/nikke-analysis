@@ -1,0 +1,34 @@
+{
+  "source": "enikk_soloraid",
+  "run_id": "20261211T232649Z",
+  "sealed_at": "2026-12-11T23:26:51+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "season-044.json",
+      "url": "https://enikk.app/api/graphql",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "db8cdaabf3c9788c8323dcd39bdaee22e910220d4f177fc86d4ccea0d6dc6bb7",
+      "bytes": 432349,
+      "fetched_at": "2026-12-11T23:26:51+00:00",
+      "meta": {
+        "kind": "rankings",
+        "raid": 44,
+        "lastupdated": "2026-12-11T22:55:00.000Z",
+        "rankers": 300
+      }
+    }
+  ],
+  "extra": {
+    "base_url": "https://enikk.app",
+    "query": "query SoloRaidRankings($raid: Float!) { SRRankings(raid: $raid) { rank playerid server damage cp collectionTime firstAppeared teams } }",
+    "listed": 44,
+    "fetched": [
+      44
+    ],
+    "unchanged": [],
+    "no_rankings_yet": [],
+    "failed": {}
+  }
+}

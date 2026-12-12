@@ -1,18 +1,18 @@
 element,element_rank,unit_id,name_ko,name_en,source,element_lift,element_tier,element_seasons,treasure,overall_tier,overall,overall_rank,provisional
-Fire,1,019,마리안 : 퀸,Marian: Queen,own,1.634701,SS,1,False,SS,1.033116,3,True
-Fire,2,016,라피 : 레드 후드,Rapi: Red Hood,own,1.527036,SS,7,False,SS,0.9486,5,False
-Fire,3,472,홍련 : 신살,Scarlet: Goddeath,own,1.237689,S,1,False,S,0.626063,11,True
+Fire,1,019,마리안 : 퀸,Marian: Queen,own,1.634701,SS,1,False,SS,1.033472,3,True
+Fire,2,016,라피 : 레드 후드,Rapi: Red Hood,own,1.527036,SS,7,False,SS,0.948814,5,False
+Fire,3,472,홍련 : 신살,Scarlet: Goddeath,own,1.237689,S,1,False,S,0.621075,12,True
 Fire,4,073,브리드 : 사일런트 트랙,Brid: Silent Track,own,1.228907,S,4,False,B,0.245781,31,False
-Fire,5,075,디젤 : 윈터 스위츠,Diesel: Winter Sweets,own,1.113021,S,4,False,A,0.256051,30,False
-Fire,6,871,유키코,Yukiko,own,1.097093,A,2,False,B,0.219959,36,False
-Fire,7,162,미하라 : 본딩 체인,Mihara: Bonding Chain,own,1.005963,A,6,False,B,0.230239,34,False
+Fire,5,075,디젤 : 윈터 스위츠,Diesel: Winter Sweets,own,1.113021,S,4,False,A,0.256188,30,False
+Fire,6,871,유키코,Yukiko,own,1.097093,A,2,False,B,0.219958,36,False
+Fire,7,162,미하라 : 본딩 체인,Mihara: Bonding Chain,own,1.005963,A,6,False,B,0.230564,34,False
 Fire,8,870,퀸(마코토),Queen (Makoto),own,0.987482,A,2,False,B,0.197496,39,False
 Fire,9,583,아르카나 : 포츈 메이트,Arcana: Fortune Mate,own,0.853534,A,3,False,A,0.393089,22,False
 Fire,10,101,드레이크,Drake,own,0.69223,B,6,True,A,0.281115,28,False
 Fire,11,191,앨리스,Alice,own,0.451112,C,10,False,C,0.090222,67,False
 Fire,12,514,그레이브,Grave,own,0.402994,C,7,False,C,0.135117,56,False
-Fire,13,260,모더니아,Modernia,own,0.388875,C,10,False,C,0.077775,70,False
-Fire,14,032,미란다,Miranda,own,0.309021,C,6,True,A,0.442346,20,False
+Fire,13,260,모더니아,Modernia,own,0.388875,C,10,False,C,0.077775,71,False
+Fire,14,032,미란다,Miranda,own,0.309021,C,6,True,A,0.442108,20,False
 Fire,15,831,레이,Rei,own,0.293271,C,8,False,D,0.058654,74,False
 Fire,16,473,라푼젤 : 생츄어리,Rapunzel: Sanctuary,own,0.002922,F,1,False,F,0.000584,81,True
 Fire,17,010,라피,Rapi,own,0.0,F,10,False,F,0.0,82,False
@@ -43,23 +43,23 @@ Fire,17,801,파워,Power,own,0.0,F,10,False,F,0.0,82,False
 Fire,17,810,2B,2B,own,0.0,F,10,False,F,0.0,82,False
 Fire,17,811,A2,A2,own,0.0,F,10,False,F,0.0,82,False
 Fire,17,830,아스카,Asuka,own,0.0,F,8,False,F,0.0,82,False
-Water,1,471,스노우 화이트 : 헤비암즈,Snow White: Heavy Arms,own,1.88891,SS,3,False,S,0.771423,8,False
+Water,1,471,스노우 화이트 : 헤비암즈,Snow White: Heavy Arms,own,1.88891,SS,3,False,S,0.771122,8,False
 Water,2,234,도로시 : 세렌디피티,Dorothy: Serendipity,own,1.107959,S,4,False,A,0.349973,24,False
 Water,3,192,토브,Tove,own,1.107959,S,4,True,A,0.455361,19,False
-Water,4,170,프리바티,Privaty,own,1.031881,A,2,True,SS,0.924222,6,False
+Water,4,170,프리바티,Privaty,own,1.031881,A,2,True,SS,0.924398,6,False
 Water,5,194,루드밀라 : 윈터 오너,Ludmilla: Winter Owner,own,0.892132,A,9,False,B,0.178426,42,False
 Water,6,074,솔린 : 프로스트 티켓,Soline: Frost Ticket,own,0.857311,A,3,False,A,0.290067,27,False
 Water,7,502,일레그 : 붐 앤 쇼크,Elegg: Boom and Shock,own,0.837932,A,4,False,B,0.167586,44,False
-Water,8,354,마스트 : 로망틱 메이드,Mast: Romantic Maid,own,0.831601,A,6,False,SS,0.923224,7,False
-Water,9,352,헬름,Helm,own,0.823297,A,6,True,A,0.350368,23,False
+Water,8,354,마스트 : 로망틱 메이드,Mast: Romantic Maid,own,0.831601,A,6,False,SS,0.923215,7,False
+Water,9,352,헬름,Helm,own,0.823297,A,6,True,A,0.351036,23,False
 Water,10,580,팬텀,Phantom,own,0.792848,B,1,True,B,0.15857,48,False
 Water,11,140,슈가,Sugar,skill,0.792683,B,1,True,B,0.158537,49,False
-Water,12,355,앵커 : 이노센트 메이드,Anchor: Innocent Maid,own,0.761179,B,6,False,A,0.458128,18,False
-Water,13,404,길티 : 마이티 바니,Guilty: Mighty Bunny,own,0.727348,B,1,False,B,0.14547,52,False
+Water,12,355,앵커 : 이노센트 메이드,Anchor: Innocent Maid,own,0.761179,B,6,False,A,0.458095,18,False
+Water,13,404,길티 : 마이티 바니,Guilty: Mighty Bunny,own,0.727348,B,1,False,B,0.14547,53,False
 Water,14,405,신 : 스위프트 바니,Sin: Swift Bunny,own,0.622482,B,1,False,C,0.124496,61,False
 Water,15,520,브래디,Bready,own,0.527576,B,5,False,C,0.105515,64,False
 Water,16,403,퀀시 : 이스케이프 퀸,Quency: Escape Queen,own,0.450584,C,7,False,C,0.090117,68,False
-Water,17,601,프리카,Prika,own,0.19555,D,2,False,A,0.475152,16,False
+Water,17,601,프리카,Prika,own,0.19555,D,2,False,A,0.475116,16,False
 Water,18,014,네온 : 블루 오션,Neon: Blue Ocean,own,0.0,F,10,False,F,0.0,82,False
 Water,18,023,델타 : 닌자 시프,Delta: Ninja Thief,own,0.0,F,3,False,F,0.0,82,False
 Water,18,030,폴리,Poli,own,0.0,F,4,True,F,0.0,82,False
@@ -88,20 +88,20 @@ Water,18,820,렘,Rem,own,0.0,F,8,False,F,0.0,82,False
 Water,18,821,에밀리아,Emilia,own,0.0,F,8,False,F,0.0,82,False
 Water,18,836,사쿠라,Sakura,own,0.0,F,5,False,F,0.0,82,False
 Water,,063,벨로타 : 펌킨 위치,Belorta: Pumpkin Witch,own,,,0,False,F,0.0,82,True
-Wind,1,225,홍련 : 흑영,Scarlet: Black Shadow,own,1.703586,SS,6,False,A,0.340717,26,False
-Wind,2,262,리버렐리오,Liberalio,own,1.662758,SS,3,False,A,0.535009,15,False
-Wind,3,513,리틀 머메이드,Little Mermaid,own,1.218335,S,3,False,SS,0.991538,4,False
-Wind,4,223,나유타,Nayuta,own,1.005447,A,3,False,S,0.623336,12,False
-Wind,5,835,아스카 : WILLE,Asuka: WILLE,own,0.89987,A,4,False,B,0.179974,41,False
-Wind,6,034,키리 : 블라인드 루돌프,Quiry: Blind Rudolph,own,0.777769,B,1,False,B,0.155554,50,True
-Wind,7,103,라플라스 : 얼티밋 히어로,Laplace: Ultimate Hero,own,0.741801,B,1,False,B,0.148726,51,False
-Wind,8,316,벨벳,Velvet,own,0.727144,B,2,False,B,0.145429,53,False
-Wind,9,104,드레이크 : 그레이트 빌런,Drake: Great Villain,own,0.659993,B,1,False,C,0.132354,58,False
-Wind,10,522,브래디 : 산타 슈톨렌,Bready: Santa Stollen,own,0.628091,B,1,False,C,0.125618,60,True
-Wind,11,834,레이 (가칭),Rei (Tentative Name),own,0.392659,C,4,False,C,0.078532,69,False
-Wind,12,105,맥스웰 : 오디너리 미케닉,Maxwell: Ordinary Mechanic,own,0.334472,C,1,False,C,0.077276,71,False
-Wind,13,570,아크레인저 블랙,Ark Ranger Black,own,0.332871,C,2,False,D,0.066574,72,False
-Wind,14,431,볼륨,Volume,own,0.139306,D,7,False,D,0.027861,77,False
+Wind,1,225,홍련 : 흑영,Scarlet: Black Shadow,own,1.703487,SS,6,False,A,0.340697,26,False
+Wind,2,262,리버렐리오,Liberalio,own,1.66236,SS,3,False,A,0.534929,14,False
+Wind,3,513,리틀 머메이드,Little Mermaid,own,1.218286,S,3,False,SS,0.991528,4,False
+Wind,4,223,나유타,Nayuta,own,1.006962,A,3,False,S,0.623639,11,False
+Wind,5,835,아스카 : WILLE,Asuka: WILLE,own,0.901113,A,4,False,B,0.180223,41,False
+Wind,6,034,키리 : 블라인드 루돌프,Quiry: Blind Rudolph,own,0.777515,B,1,False,B,0.155503,50,True
+Wind,7,103,라플라스 : 얼티밋 히어로,Laplace: Ultimate Hero,own,0.736816,B,1,False,B,0.147729,51,False
+Wind,8,316,벨벳,Velvet,own,0.730773,B,2,False,B,0.146155,52,False
+Wind,9,104,드레이크 : 그레이트 빌런,Drake: Great Villain,own,0.666833,B,1,False,C,0.133721,58,False
+Wind,10,522,브래디 : 산타 슈톨렌,Bready: Santa Stollen,own,0.641333,B,1,False,C,0.128267,60,True
+Wind,11,834,레이 (가칭),Rei (Tentative Name),own,0.391227,C,4,False,C,0.078245,69,False
+Wind,12,105,맥스웰 : 오디너리 미케닉,Maxwell: Ordinary Mechanic,own,0.338713,C,1,False,C,0.078124,70,False
+Wind,13,570,아크레인저 블랙,Ark Ranger Black,own,0.330003,C,2,False,D,0.066001,72,False
+Wind,14,431,볼륨,Volume,own,0.138869,D,7,False,D,0.027774,77,False
 Wind,15,020,델타,Delta,own,0.0,F,7,False,F,0.0,82,False
 Wind,15,033,키리,Quiry,own,0.0,F,6,False,F,0.0,82,False
 Wind,15,040,D,D,own,0.0,F,7,False,F,0.0,82,False
@@ -129,22 +129,22 @@ Wind,15,590,모리,Mori,own,0.0,F,3,False,F,0.0,82,False
 Wind,15,802,히메노,Himeno,own,0.0,F,7,False,F,0.0,82,False
 Wind,15,822,람,Ram,own,0.0,F,5,False,F,0.0,82,False
 Wind,15,852,릴리,Lily,own,0.0,F,3,False,F,0.0,82,False
-Iron,1,515,신데렐라 : 크리스탈 웨이브,Cinderella: Crystal Wave,own,1.98086,SS,1,False,S,0.690596,9,False
-Iron,2,016,라피 : 레드 후드,Rapi: Red Hood,skill,1.775604,SS,4,False,SS,0.9486,5,False
-Iron,3,330,크라운,Crown,own,1.565905,SS,6,False,SS,1.106564,2,False
+Iron,1,515,신데렐라 : 크리스탈 웨이브,Cinderella: Crystal Wave,own,1.98086,SS,1,False,S,0.691312,9,False
+Iron,2,016,라피 : 레드 후드,Rapi: Red Hood,skill,1.775604,SS,4,False,SS,0.948814,5,False
+Iron,3,330,크라운,Crown,own,1.565905,SS,6,False,SS,1.10639,2,False
 Iron,4,850,이브,EVE,own,0.974829,A,4,False,B,0.194966,40,False
 Iron,5,851,레이븐,Raven,own,0.851942,A,4,False,B,0.170388,43,False
 Iron,6,353,헬름 : 아쿠아마린,Helm: Aquamarine,own,0.80459,A,7,False,B,0.160918,47,False
-Iron,7,600,민트,Mint,own,0.771293,B,1,False,S,0.662748,10,False
+Iron,7,600,민트,Mint,own,0.771293,B,1,False,S,0.662664,10,False
 Iron,8,220,스노우 화이트,Snow White,own,0.679733,B,7,False,C,0.135947,55,False
-Iron,9,082,리타,Liter,own,0.663372,B,7,False,A,0.46124,17,False
+Iron,9,082,리타,Liter,own,0.663372,B,7,False,A,0.462493,17,False
 Iron,10,322,마르차나 : 마린 스터디,Marciana: Marine Study,own,0.644989,B,1,False,C,0.128998,59,False
 Iron,11,470,레드 후드,Red Hood,own,0.599435,B,7,False,C,0.134568,57,False
 Iron,12,860,치사토,Chisato,own,0.585564,B,2,False,C,0.117113,62,False
 Iron,13,861,타키나,Takina,own,0.577123,B,2,False,B,0.242875,33,False
 Iron,14,314,소다 : 트윙클링 바니,Soda: Twinkling Bunny,own,0.460834,C,5,False,C,0.092167,66,False
 Iron,15,102,맥스웰,Maxwell,own,0.317682,C,7,False,D,0.063536,73,False
-Iron,16,315,에이드 : 에이전트 바니,Ade: Agent Bunny,own,0.290824,C,3,False,B,0.165391,45,False
+Iron,16,315,에이드 : 에이전트 바니,Ade: Agent Bunny,own,0.290824,C,3,False,B,0.165558,45,False
 Iron,17,143,밀크 : 블루밍 바니,Milk: Blooming Bunny,own,0.277001,C,3,False,D,0.0554,75,False
 Iron,18,100,라플라스,Laplace,own,0.005847,F,5,True,F,0.001169,80,False
 Iron,19,012,아니스,Anis,own,0.0,F,7,False,F,0.0,82,False
@@ -171,19 +171,19 @@ Iron,19,862,쿠루미,Kurumi,own,0.0,F,2,False,F,0.0,82,False
 Iron,,140,슈가,Sugar,own,,,0,True,B,0.158537,49,False
 Iron,,530,스카이,Sky,own,,,0,False,F,0.0,82,True
 Iron,,872,아이기스,Aigis,own,,,0,False,F,0.0,82,True
-Electric,1,511,신데렐라,Cinderella,own,2.113685,SS,5,False,A,0.43563,21,False
+Electric,1,511,신데렐라,Cinderella,own,2.113685,SS,5,False,A,0.435062,21,False
 Electric,2,581,아르카나,Arcana,own,1.747268,SS,3,False,A,0.349454,25,False
 Electric,3,231,이사벨,Isabel,own,1.380275,S,9,False,A,0.276055,29,False
-Electric,4,017,아니스 : 스타,Anis: Star,own,1.284786,S,2,False,SS,1.637695,1,False
-Electric,5,411,플로라,Flora,own,1.175738,S,1,True,A,0.536057,14,False
-Electric,6,018,네온 : 비전 아이,Neon: Vision Eye,own,1.140389,S,2,False,B,0.229801,35,False
+Electric,4,017,아니스 : 스타,Anis: Star,own,1.284786,S,2,False,SS,1.637645,1,False
+Electric,5,411,플로라,Flora,own,1.175738,S,1,True,A,0.532321,15,False
+Electric,6,018,네온 : 비전 아이,Neon: Vision Eye,own,1.140389,S,2,False,B,0.229784,35,False
 Electric,7,015,아니스 : 스파클링 서머,Anis: Sparkling Summer,own,1.057005,A,8,False,B,0.211401,37,False
-Electric,8,281,목단,Moran,own,0.831212,A,2,True,S,0.574473,13,False
+Electric,8,281,목단,Moran,own,0.831212,A,2,True,S,0.573397,13,False
 Electric,9,183,메이든 : 아이스 로즈,Maiden: Ice Rose,own,0.807419,A,4,False,B,0.161484,46,False
 Electric,10,280,로산나,Rosanna,own,0.712303,B,1,True,B,0.142461,54,False
 Electric,11,391,아인,Ein,own,0.576483,B,6,False,C,0.115297,63,False
 Electric,12,840,에이다,Ada,own,0.573881,B,3,False,B,0.243654,32,False
-Electric,13,272,루주,Rouge,own,0.50605,B,5,False,B,0.203864,38,False
+Electric,13,272,루주,Rouge,own,0.50605,B,5,False,B,0.203449,38,False
 Electric,14,041,K,K,own,0.0,F,3,False,F,0.0,82,False
 Electric,14,060,벨로타,Belorta,own,0.0,F,9,False,F,0.0,82,False
 Electric,14,180,길로틴,Guillotine,own,0.0,F,9,False,F,0.0,82,False
@@ -201,7 +201,7 @@ Electric,14,381,비스킷,Biscuit,own,0.0,F,9,False,F,0.0,82,False
 Electric,14,390,츠바이,Zwei,own,0.0,F,2,True,C,0.100793,65,False
 Electric,14,401,신,Sin,own,0.0,F,9,False,F,0.0,82,False
 Electric,14,402,퀀시,Quency,own,0.0,F,9,False,F,0.0,82,False
-Electric,14,412,트리나,Trina,own,0.0,F,3,False,F,0.00205,79,False
+Electric,14,412,트리나,Trina,own,0.0,F,3,False,F,0.001828,79,False
 Electric,14,430,노이즈,Noise,own,0.0,F,9,False,F,0.0,82,False
 Electric,14,441,아비스타,Avistar,own,0.0,F,2,False,F,0.0,82,False
 Electric,14,450,나가,Naga,own,0.0,F,7,False,D,0.048135,76,False

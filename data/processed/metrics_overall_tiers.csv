@@ -1,83 +1,83 @@
 overall_rank,unit_id,name_ko,name_en,element,extra_elements,treasure_elements,overall,overall_tier,provisional,borrowed,elements_observed,seasons_observed,last_season,treasure,burst,unit_class,rarity,release_date,first_used,run_from,last_used,seasons_used,seasons_out,returns,idle_days,missed_own,retired,generality,generality_band,curve,curve_g_peak,curve_g_low
-1,017,아니스 : 스타,Anis: Star,Electric,,,1.637695,SS,False,False,5,9,44,False,I,Defender,SSR,2026-04-23,36,36,44,9,9,0,0.0,0,False,1.139659,generalist,general,1.133835,1.166661
-2,330,크라운,Crown,Iron,,,1.106564,SS,False,False,5,32,44,False,II,Defender,SSR,2024-04-25,13,13,44,32,32,0,0.0,0,False,0.837828,generalist,general,1.023034,0.810988
-3,019,마리안 : 퀸,Marian: Queen,Fire,,,1.033116,SS,True,False,2,2,44,False,III,Attacker,SSR,2026-10-29,43,43,44,2,2,0,0.0,0,False,0.701289,generalist,unknown,0.701289,0.701289
-4,513,리틀 머메이드,Little Mermaid,Wind,,,0.991538,SS,False,False,5,20,44,False,I,Supporter,SSR,2025-04-24,25,25,44,20,20,0,0.0,0,False,0.87899,generalist,faded,0.92414,0.845074
-5,016,라피 : 레드 후드,Rapi: Red Hood,Fire,Iron,,0.9486,SS,False,False,5,24,44,False,III,Attacker,SSR,2025-01-01,21,21,44,24,24,0,0.0,0,False,0.545838,element_first,general,0.884936,0.373925
-6,170,프리바티,Privaty,Water,,,0.924222,SS,False,False,5,11,44,True,III,Attacker,SSR,2022-11-04,1,34,44,34,44,1,0.0,0,False,1.044483,generalist,narrowed,0.826544,0.005392
-7,354,마스트 : 로망틱 메이드,Mast: Romantic Maid,Water,,,0.923224,SS,False,False,5,23,44,False,II,Supporter,SSR,2025-01-30,22,22,44,23,23,0,0.0,0,False,1.0556,generalist,general,1.092663,1.005996
-8,471,스노우 화이트 : 헤비암즈,Snow White: Heavy Arms,Water,,,0.771423,S,False,False,5,12,44,False,III,Attacker,SSR,2026-01-01,33,33,44,12,12,0,0.0,0,False,0.458558,element_first,specialist,0.487841,0.429166
-9,515,신데렐라 : 크리스탈 웨이브,Cinderella: Crystal Wave,Iron,,,0.690596,S,False,False,5,7,44,False,III,Attacker,SSR,2026-07-02,38,38,44,7,7,0,0.0,0,False,0.345977,element_first,unknown,0.345977,0.345977
-10,600,민트,Mint,Iron,,,0.662748,S,False,False,5,8,44,False,II,Supporter,SSR,2026-05-14,37,37,44,8,8,0,0.0,0,False,0.976161,generalist,unknown,0.976161,0.976161
-11,472,홍련 : 신살,Scarlet: Goddeath,Fire,,,0.626063,S,True,False,2,2,44,False,III,Attacker,SSR,2026-11-05,43,43,44,2,2,0,0.0,0,False,0.553126,element_first,unknown,0.553126,0.553126
-12,223,나유타,Nayuta,Wind,,,0.623336,S,False,False,5,14,44,False,II,Supporter,SSR,2025-10-30,31,31,44,14,14,0,0.0,0,False,0.615021,element_first,general,0.815641,0.617152
-13,281,목단,Moran,Electric,,,0.574473,S,False,False,5,11,44,True,I,Defender,SSR,2024-01-25,34,34,44,11,35,0,0.0,0,False,0.761215,generalist,general,0.801421,0.875404
-14,411,플로라,Flora,Electric,,,0.536057,A,False,False,4,5,44,True,II,Supporter,SSR,2024-11-21,40,40,44,5,25,0,0.0,0,False,0.416692,element_first,specialist,0.334165,0.334165
-15,262,리버렐리오,Liberalio,Wind,,,0.535009,A,False,False,5,14,44,False,III,Attacker,SSR,2025-11-06,31,31,44,10,14,0,0.0,0,False,0.214228,specialist,specialist,0.404489,0.203491
-16,601,프리카,Prika,Water,,,0.475152,A,False,False,5,8,44,False,II,Supporter,SSR,2026-05-28,37,37,44,8,8,0,0.0,0,False,1.636173,generalist,general,1.243478,1.243478
-17,082,리타,Liter,Iron,,,0.46124,A,False,False,5,44,44,False,I,Supporter,SSR,2022-11-04,1,1,44,44,44,0,0.0,0,False,0.809573,generalist,faded,0.954066,0.652405
-18,355,앵커 : 이노센트 메이드,Anchor: Innocent Maid,Water,,,0.458128,A,False,False,5,23,44,False,II,Supporter,SSR,2025-02-06,22,22,44,18,23,0,0.0,0,False,0.813994,generalist,general,1.092663,0.452241
+1,017,아니스 : 스타,Anis: Star,Electric,,,1.637645,SS,False,False,5,9,44,False,I,Defender,SSR,2026-04-23,36,36,44,9,9,0,0.0,0,False,1.13964,generalist,general,1.133804,1.166601
+2,330,크라운,Crown,Iron,,,1.10639,SS,False,False,5,32,44,False,II,Defender,SSR,2024-04-25,13,13,44,32,32,0,0.0,0,False,0.837737,generalist,general,1.023034,0.810818
+3,019,마리안 : 퀸,Marian: Queen,Fire,,,1.033472,SS,True,False,2,2,44,False,III,Attacker,SSR,2026-10-29,43,43,44,2,2,0,0.0,0,False,0.701519,generalist,unknown,0.701519,0.701519
+4,513,리틀 머메이드,Little Mermaid,Wind,,,0.991528,SS,False,False,5,20,44,False,I,Supporter,SSR,2025-04-24,25,25,44,20,20,0,0.0,0,False,0.879028,generalist,faded,0.92414,0.845074
+5,016,라피 : 레드 후드,Rapi: Red Hood,Fire,Iron,,0.948814,SS,False,False,5,24,44,False,III,Attacker,SSR,2025-01-01,21,21,44,24,24,0,0.0,0,False,0.546368,element_first,general,0.884936,0.373925
+6,170,프리바티,Privaty,Water,,,0.924398,SS,False,False,5,11,44,True,III,Attacker,SSR,2022-11-04,1,34,44,34,44,1,0.0,0,False,1.044608,generalist,narrowed,0.826544,0.005392
+7,354,마스트 : 로망틱 메이드,Mast: Romantic Maid,Water,,,0.923215,SS,False,False,5,23,44,False,II,Supporter,SSR,2025-01-30,22,22,44,23,23,0,0.0,0,False,1.055592,generalist,general,1.092663,1.005996
+8,471,스노우 화이트 : 헤비암즈,Snow White: Heavy Arms,Water,,,0.771122,S,False,False,5,12,44,False,III,Attacker,SSR,2026-01-01,33,33,44,12,12,0,0.0,0,False,0.458265,element_first,specialist,0.487841,0.428556
+9,515,신데렐라 : 크리스탈 웨이브,Cinderella: Crystal Wave,Iron,,,0.691312,S,False,False,5,7,44,False,III,Attacker,SSR,2026-07-02,38,38,44,7,7,0,0.0,0,False,0.346736,element_first,unknown,0.346736,0.346736
+10,600,민트,Mint,Iron,,,0.662664,S,False,False,5,8,44,False,II,Supporter,SSR,2026-05-14,37,37,44,8,8,0,0.0,0,False,0.976086,generalist,unknown,0.976086,0.976086
+11,223,나유타,Nayuta,Wind,,,0.623639,S,False,False,5,14,44,False,II,Supporter,SSR,2025-10-30,31,31,44,14,14,0,0.0,0,False,0.613865,element_first,general,0.815641,0.617152
+12,472,홍련 : 신살,Scarlet: Goddeath,Fire,,,0.621075,S,True,False,2,2,44,False,III,Attacker,SSR,2026-11-05,43,43,44,2,2,0,0.0,0,False,0.547834,element_first,unknown,0.547834,0.547834
+13,281,목단,Moran,Electric,,,0.573397,S,False,False,5,11,44,True,I,Defender,SSR,2024-01-25,34,34,44,11,35,0,0.0,0,False,0.760033,generalist,general,0.799469,0.871989
+14,262,리버렐리오,Liberalio,Wind,,,0.534929,A,False,False,5,14,44,False,III,Attacker,SSR,2025-11-06,31,31,44,10,14,0,0.0,0,False,0.214316,specialist,specialist,0.404489,0.203491
+15,411,플로라,Flora,Electric,,,0.532321,A,False,False,4,5,44,True,II,Supporter,SSR,2024-11-21,40,40,44,5,25,0,0.0,0,False,0.412949,element_first,specialist,0.325857,0.325857
+16,601,프리카,Prika,Water,,,0.475116,A,False,False,5,8,44,False,II,Supporter,SSR,2026-05-28,37,37,44,8,8,0,0.0,0,False,1.636146,generalist,general,1.243478,1.243478
+17,082,리타,Liter,Iron,,,0.462493,A,False,False,5,44,44,False,I,Supporter,SSR,2022-11-04,1,1,44,44,44,0,0.0,0,False,0.811034,generalist,faded,0.954066,0.652405
+18,355,앵커 : 이노센트 메이드,Anchor: Innocent Maid,Water,,,0.458095,A,False,False,5,23,44,False,II,Supporter,SSR,2025-02-06,22,22,44,18,23,0,0.0,0,False,0.813949,generalist,general,1.092663,0.452241
 19,192,토브,Tove,Water,,,0.455361,A,False,False,5,18,44,True,I,Supporter,SSR,2023-11-23,10,10,43,31,37,0,24.166667,0,False,0.418361,element_first,general,0.82714,0.405519
-20,032,미란다,Miranda,Fire,,,0.442346,A,False,False,5,23,44,True,I,Supporter,SSR,2022-11-04,1,25,44,34,44,1,0.0,0,False,1.938027,generalist,faded,0.954474,0.63467
-21,511,신데렐라,Cinderella,Electric,,,0.43563,A,False,False,5,26,44,False,III,Defender,SSR,2024-10-31,19,19,44,21,26,0,0.0,0,False,0.035996,specialist,specialist,0.494694,0.019621
+20,032,미란다,Miranda,Fire,,,0.442108,A,False,False,5,23,44,True,I,Supporter,SSR,2022-11-04,1,25,44,34,44,1,0.0,0,False,1.937913,generalist,faded,0.954474,0.63467
+21,511,신데렐라,Cinderella,Electric,,,0.435062,A,False,False,5,26,44,False,III,Defender,SSR,2024-10-31,19,19,44,21,26,0,0.0,0,False,0.035278,specialist,specialist,0.494694,0.017063
 22,583,아르카나 : 포츈 메이트,Arcana: Fortune Mate,Fire,,,0.393089,A,False,False,5,10,44,False,II,Attacker,SSR,2026-03-19,35,35,43,7,10,0,24.166667,0,False,0.6173,element_first,specialist,0.39731,0.0
-23,352,헬름,Helm,Water,,,0.350368,A,False,False,5,23,44,True,III,Attacker,SSR,2022-11-10,1,1,44,40,44,0,0.0,0,False,0.42684,element_first,narrowed,0.946428,0.291266
+23,352,헬름,Helm,Water,,,0.351036,A,False,False,5,23,44,True,III,Attacker,SSR,2022-11-10,1,1,44,40,44,0,0.0,0,False,0.428364,element_first,narrowed,0.946428,0.294857
 24,234,도로시 : 세렌디피티,Dorothy: Serendipity,Water,,,0.349973,A,False,False,5,18,44,False,III,Attacker,SSR,2025-07-17,27,27,43,15,18,0,24.166667,0,False,0.309519,element_first,specialist,0.454141,0.182205
-25,581,아르카나,Arcana,Electric,,,0.349454,A,False,False,5,19,44,False,II,Supporter,SSR,2025-05-15,30,30,42,3,19,0,52.166667,0,False,0.002993,specialist,specialist,0.002824,0.0
-26,225,홍련 : 흑영,Scarlet: Black Shadow,Wind,,,0.340717,A,False,False,5,36,44,False,III,Attacker,SSR,2024-01-01,9,9,44,24,36,0,0.0,0,False,0.008112,specialist,narrowed,0.543407,0.007391
+25,581,아르카나,Arcana,Electric,,,0.349454,A,False,False,5,19,44,False,II,Supporter,SSR,2025-05-15,30,30,42,3,19,0,52.166667,0,False,0.003065,specialist,specialist,0.002824,0.0
+26,225,홍련 : 흑영,Scarlet: Black Shadow,Wind,,,0.340697,A,False,False,5,36,44,False,III,Attacker,SSR,2024-01-01,9,9,44,24,36,0,0.0,0,False,0.008113,specialist,narrowed,0.543407,0.007391
 27,074,솔린 : 프로스트 티켓,Soline: Frost Ticket,Water,,,0.290067,A,False,False,5,13,44,False,I,Supporter,SSR,2025-11-20,32,32,43,10,13,0,24.166667,0,False,0.483246,element_first,general,0.512676,0.407532
-28,101,드레이크,Drake,Fire,,,0.281115,A,False,False,5,23,44,True,III,Attacker,SSR,2022-11-04,1,1,43,27,44,0,24.166667,0,False,0.011408,specialist,narrowed,0.963848,0.002768
-29,231,이사벨,Isabel,Electric,,,0.276055,A,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,30,42,5,44,1,52.166667,0,False,0.002993,specialist,specialist,0.0,0.0
-30,075,디젤 : 윈터 스위츠,Diesel: Winter Sweets,Fire,,,0.256051,A,False,False,5,13,44,False,III,Attacker,SSR,2025-12-04,32,32,44,11,13,0,0.0,0,False,0.043356,specialist,specialist,0.24044,0.040363
+28,101,드레이크,Drake,Fire,,,0.281115,A,False,False,5,23,44,True,III,Attacker,SSR,2022-11-04,1,1,43,27,44,0,24.166667,0,False,0.011408,specialist,narrowed,0.963848,0.002767
+29,231,이사벨,Isabel,Electric,,,0.276055,A,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,30,42,5,44,1,52.166667,0,False,0.003065,specialist,specialist,0.0,0.0
+30,075,디젤 : 윈터 스위츠,Diesel: Winter Sweets,Fire,,,0.256188,A,False,False,5,13,44,False,III,Attacker,SSR,2025-12-04,32,32,44,11,13,0,0.0,0,False,0.044028,specialist,specialist,0.24044,0.040363
 31,073,브리드 : 사일런트 트랙,Brid: Silent Track,Fire,,,0.245781,B,False,False,5,13,44,False,II,Supporter,SSR,2025-12-11,32,32,43,4,13,0,24.166667,0,False,0.0,specialist,specialist,0.0,0.0
-32,840,에이다,Ada,Electric,,,0.243654,B,False,False,5,15,44,False,III,Attacker,SSR,2025-09-24,30,30,42,9,15,0,52.166667,0,False,0.22377,specialist,narrowed,0.825543,0.003239
+32,840,에이다,Ada,Electric,,,0.243654,B,False,False,5,15,44,False,III,Attacker,SSR,2025-09-24,30,30,42,9,15,0,52.166667,0,False,0.223762,specialist,narrowed,0.825543,0.003204
 33,861,타키나,Takina,Iron,,,0.242875,B,False,False,5,11,44,False,II,Supporter,SSR,2026-02-19,34,34,42,5,11,0,52.166667,0,False,0.517711,element_first,specialist,0.284372,0.284372
-34,162,미하라 : 본딩 체인,Mihara: Bonding Chain,Fire,,,0.230239,B,False,False,5,20,44,False,III,Attacker,SSR,2025-05-01,25,25,44,18,20,0,0.0,0,False,0.071106,specialist,specialist,0.452532,0.018319
-35,018,네온 : 비전 아이,Neon: Vision Eye,Electric,,,0.229801,B,False,False,5,9,44,False,III,Attacker,SSR,2026-04-30,36,36,42,4,9,0,52.166667,0,False,0.084617,specialist,specialist,0.115892,0.013603
-36,871,유키코,Yukiko,Fire,,,0.219959,B,False,False,4,5,44,False,III,Attacker,SSR,2026-08-20,40,40,43,2,5,0,24.166667,0,False,0.001274,specialist,specialist,0.0,0.0
+34,162,미하라 : 본딩 체인,Mihara: Bonding Chain,Fire,,,0.230564,B,False,False,5,20,44,False,III,Attacker,SSR,2025-05-01,25,25,44,18,20,0,0.0,0,False,0.073365,specialist,specialist,0.452532,0.018319
+35,018,네온 : 비전 아이,Neon: Vision Eye,Electric,,,0.229784,B,False,False,5,9,44,False,III,Attacker,SSR,2026-04-30,36,36,42,4,9,0,52.166667,0,False,0.084585,specialist,specialist,0.115892,0.013482
+36,871,유키코,Yukiko,Fire,,,0.219958,B,False,False,4,5,44,False,III,Attacker,SSR,2026-08-20,40,40,43,2,5,0,24.166667,0,False,0.001274,specialist,specialist,0.0,0.0
 37,015,아니스 : 스파클링 서머,Anis: Sparkling Summer,Electric,,,0.211401,B,False,False,5,41,44,False,III,Supporter,SSR,2023-08-03,4,4,42,29,41,0,52.166667,0,False,0.001289,specialist,narrowed,0.55894,0.0
-38,272,루주,Rouge,Electric,,,0.203864,B,False,False,5,27,44,False,I,Supporter,SSR,2024-09-19,18,18,44,22,27,0,0.0,0,False,0.440381,element_first,narrowed,0.531587,0.117072
+38,272,루주,Rouge,Electric,,,0.203449,B,False,False,5,27,44,False,I,Supporter,SSR,2024-09-19,18,18,44,22,27,0,0.0,0,False,0.43833,element_first,narrowed,0.531587,0.117072
 39,870,퀸(마코토),Queen (Makoto),Fire,,,0.197496,B,False,False,4,5,44,False,III,Attacker,SSR,2026-08-13,40,40,43,2,5,0,24.166667,0,False,0.0,specialist,specialist,0.0,0.0
 40,850,이브,EVE,Iron,,,0.194966,B,False,False,5,19,44,False,III,Attacker,SSR,2025-06-12,26,26,39,4,19,0,143.166667,0,False,0.0,specialist,specialist,0.0,0.0
-41,835,아스카 : WILLE,Asuka: WILLE,Wind,,,0.179974,B,False,False,5,22,44,False,III,Attacker,SSR,2025-02-20,23,23,44,8,22,0,0.0,0,False,0.0,specialist,specialist,0.097616,0.0
-42,194,루드밀라 : 윈터 오너,Ludmilla: Winter Owner,Water,,,0.178426,B,False,False,5,37,44,False,III,Attacker,SSR,2023-12-07,8,8,41,28,37,0,73.166667,0,False,0.028652,specialist,narrowed,0.601237,0.002318
+41,835,아스카 : WILLE,Asuka: WILLE,Wind,,,0.180223,B,False,False,5,22,44,False,III,Attacker,SSR,2025-02-20,23,23,44,8,22,0,0.0,0,False,0.0,specialist,specialist,0.097616,0.0
+42,194,루드밀라 : 윈터 오너,Ludmilla: Winter Owner,Water,,,0.178426,B,False,False,5,37,44,False,III,Attacker,SSR,2023-12-07,8,8,41,28,37,0,73.166667,0,False,0.028634,specialist,narrowed,0.601237,0.002282
 43,851,레이븐,Raven,Iron,,,0.170388,B,False,False,5,19,44,False,III,Attacker,SSR,2025-06-19,26,26,39,8,19,0,143.166667,0,False,0.003382,specialist,specialist,0.301174,0.0
 44,502,일레그 : 붐 앤 쇼크,Elegg: Boom and Shock,Water,,,0.167586,B,False,False,5,18,44,False,III,Attacker,SSR,2025-07-24,27,27,41,4,18,0,73.166667,0,False,0.0,specialist,specialist,0.000325,0.0
-45,315,에이드 : 에이전트 바니,Ade: Agent Bunny,Iron,,,0.165391,B,False,False,5,16,44,False,II,Supporter,SSR,2025-09-04,29,29,44,11,16,0,0.0,0,False,1.214457,generalist,faded,0.751761,0.48587
+45,315,에이드 : 에이전트 바니,Ade: Agent Bunny,Iron,,,0.165558,B,False,False,5,16,44,False,II,Supporter,SSR,2025-09-04,29,29,44,11,16,0,0.0,0,False,1.214984,generalist,faded,0.751761,0.48587
 46,183,메이든 : 아이스 로즈,Maiden: Ice Rose,Electric,,,0.161484,B,False,False,5,25,44,False,III,Defender,SSR,2024-12-05,20,20,42,11,25,0,52.166667,0,False,0.0,specialist,specialist,0.292165,0.0
 47,353,헬름 : 아쿠아마린,Helm: Aquamarine,Iron,,,0.160918,B,False,False,5,41,44,False,II,Attacker,SSR,2023-08-10,4,4,39,13,41,0,143.166667,0,False,0.0,specialist,specialist,0.43598,0.0
 48,580,팬텀,Phantom,Water,,,0.15857,B,False,False,4,5,44,True,III,Attacker,SSR,2024-10-10,22,41,41,4,26,1,73.166667,0,False,0.0,specialist,specialist,0.000538,0.0
 49,140,슈가,Sugar,Iron,,Water,0.158537,B,False,False,4,5,44,True,III,Attacker,SSR,2022-11-04,2,41,41,7,44,2,73.166667,0,False,0.001037,specialist,specialist,0.0,0.0
-50,034,키리 : 블라인드 루돌프,Quiry: Blind Rudolph,Wind,,,0.155554,B,True,False,1,1,44,False,III,Attacker,SSR,2026-12-10,44,44,44,1,1,0,0.0,0,False,,,unknown,,
-51,103,라플라스 : 얼티밋 히어로,Laplace: Ultimate Hero,Wind,,,0.148726,B,False,False,4,5,44,False,III,Attacker,SSR,2026-07-23,44,44,44,1,5,0,0.0,0,False,0.000925,specialist,unknown,0.000925,0.000925
-52,404,길티 : 마이티 바니,Guilty: Mighty Bunny,Water,,,0.14547,B,False,False,4,4,44,False,III,Attacker,SSR,2026-09-17,41,41,41,1,4,0,73.166667,0,False,0.0,specialist,unknown,0.0,0.0
-53,316,벨벳,Velvet,Wind,,,0.145429,B,False,False,5,11,44,False,II,Supporter,SSR,2026-01-29,36,36,44,4,11,0,0.0,0,False,0.00659,specialist,specialist,0.029149,0.029149
+50,034,키리 : 블라인드 루돌프,Quiry: Blind Rudolph,Wind,,,0.155503,B,True,False,1,1,44,False,III,Attacker,SSR,2026-12-10,44,44,44,1,1,0,0.0,0,False,,,unknown,,
+51,103,라플라스 : 얼티밋 히어로,Laplace: Ultimate Hero,Wind,,,0.147729,B,False,False,4,5,44,False,III,Attacker,SSR,2026-07-23,44,44,44,1,5,0,0.0,0,False,0.000931,specialist,unknown,0.000931,0.000931
+52,316,벨벳,Velvet,Wind,,,0.146155,B,False,False,5,11,44,False,II,Supporter,SSR,2026-01-29,36,36,44,4,11,0,0.0,0,False,0.006529,specialist,specialist,0.029149,0.029149
+53,404,길티 : 마이티 바니,Guilty: Mighty Bunny,Water,,,0.14547,B,False,False,4,4,44,False,III,Attacker,SSR,2026-09-17,41,41,41,1,4,0,73.166667,0,False,0.0,specialist,unknown,0.0,0.0
 54,280,로산나,Rosanna,Electric,,,0.142461,B,False,False,4,5,44,True,I,Attacker,SSR,2023-06-01,42,42,42,1,43,0,52.166667,0,False,0.0,specialist,specialist,0.0,0.0
 55,220,스노우 화이트,Snow White,Iron,,,0.135947,C,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,1,39,24,44,0,143.166667,0,False,0.006471,specialist,narrowed,0.53735,0.0
-56,514,그레이브,Grave,Fire,,,0.135117,C,False,False,5,26,44,False,II,Supporter,SSR,2024-11-07,19,19,43,21,26,0,24.166667,0,False,0.036794,specialist,narrowed,0.934586,0.00426
-57,470,레드 후드,Red Hood,Iron,,,0.134568,C,False,False,5,38,44,False,I-II-III,Attacker,SSR,2023-11-02,7,7,39,27,38,0,143.166667,0,False,0.145573,specialist,narrowed,0.748997,0.003559
-58,104,드레이크 : 그레이트 빌런,Drake: Great Villain,Wind,,,0.132354,C,False,False,4,4,44,False,III,Defender,SSR,2026-09-03,44,44,44,1,4,0,0.0,0,False,0.001343,specialist,unknown,0.001343,0.001343
+56,514,그레이브,Grave,Fire,,,0.135117,C,False,False,5,26,44,False,II,Supporter,SSR,2024-11-07,19,19,43,21,26,0,24.166667,0,False,0.036224,specialist,narrowed,0.934586,0.00426
+57,470,레드 후드,Red Hood,Iron,,,0.134568,C,False,False,5,38,44,False,I-II-III,Attacker,SSR,2023-11-02,7,7,39,27,38,0,143.166667,0,False,0.145558,specialist,narrowed,0.748997,0.003527
+58,104,드레이크 : 그레이트 빌런,Drake: Great Villain,Wind,,,0.133721,C,False,False,4,4,44,False,III,Defender,SSR,2026-09-03,44,44,44,1,4,0,0.0,0,False,0.00133,specialist,unknown,0.00133,0.00133
 59,322,마르차나 : 마린 스터디,Marciana: Marine Study,Iron,,,0.128998,C,False,False,5,6,44,False,III,Attacker,SSR,2026-07-09,39,39,39,1,6,0,143.166667,0,False,0.0,specialist,unknown,0.0,0.0
-60,522,브래디 : 산타 슈톨렌,Bready: Santa Stollen,Wind,,,0.125618,C,True,False,1,1,44,False,II,Attacker,SSR,2026-12-03,44,44,44,1,1,0,0.0,0,False,,,unknown,,
+60,522,브래디 : 산타 슈톨렌,Bready: Santa Stollen,Wind,,,0.128267,C,True,False,1,1,44,False,II,Attacker,SSR,2026-12-03,44,44,44,1,1,0,0.0,0,False,,,unknown,,
 61,405,신 : 스위프트 바니,Sin: Swift Bunny,Water,,,0.124496,C,False,False,4,4,44,False,III,Attacker,SSR,2026-09-24,41,41,41,1,4,0,73.166667,0,False,0.0,specialist,unknown,0.0,0.0
 62,860,치사토,Chisato,Iron,,,0.117113,C,False,False,5,11,44,False,III,Attacker,SSR,2026-02-12,34,34,39,2,11,0,143.166667,0,False,0.0,specialist,specialist,0.0,0.0
 63,391,아인,Ein,Electric,,,0.115297,C,False,False,5,29,44,False,III,Attacker,SSR,2024-07-25,16,16,42,8,29,0,52.166667,0,False,0.0,specialist,specialist,0.273465,0.0
 64,520,브래디,Bready,Water,,,0.105515,C,False,False,5,21,44,False,III,Attacker,SSR,2025-03-27,24,24,41,5,21,0,73.166667,0,False,0.0,specialist,specialist,0.0,0.0
-65,390,츠바이,Zwei,Electric,,,0.100793,C,False,False,5,11,44,True,I,Supporter,SSR,2024-08-08,34,37,41,4,29,1,73.166667,1,False,1.949856,generalist,unused,1.934898,1.934898
+65,390,츠바이,Zwei,Electric,,,0.100793,C,False,False,5,11,44,True,I,Supporter,SSR,2024-08-08,34,37,41,4,29,1,73.166667,1,False,1.949857,generalist,unused,1.934898,1.934898
 66,314,소다 : 트윙클링 바니,Soda: Twinkling Bunny,Iron,,,0.092167,C,False,False,5,31,44,False,III,Attacker,SSR,2024-05-30,14,14,39,20,31,0,143.166667,0,False,0.032846,specialist,narrowed,0.717247,0.00511
-67,191,앨리스,Alice,Fire,,,0.090222,C,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,1,43,34,44,0,24.166667,0,False,0.00601,specialist,narrowed,0.961171,0.0
+67,191,앨리스,Alice,Fire,,,0.090222,C,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,1,43,34,44,0,24.166667,0,False,0.00593,specialist,narrowed,0.961171,0.0
 68,403,퀀시 : 이스케이프 퀸,Quency: Escape Queen,Water,,,0.090117,C,False,False,5,27,44,False,III,Attacker,SSR,2024-10-03,18,18,41,8,27,0,73.166667,0,False,0.0,specialist,specialist,0.041174,0.0
-69,834,레이 (가칭),Rei (Tentative Name),Wind,,,0.078532,C,False,False,5,22,44,False,III,Attacker,SSR,2025-02-27,23,23,44,5,22,0,0.0,0,False,0.0,specialist,specialist,0.012146,0.0
-70,260,모더니아,Modernia,Fire,,,0.077775,C,False,False,5,44,44,False,III,Attacker,SSR,2023-01-01,1,1,43,29,44,0,24.166667,0,False,0.0,specialist,narrowed,1.031965,0.0
-71,105,맥스웰 : 오디너리 미케닉,Maxwell: Ordinary Mechanic,Wind,,,0.077276,C,False,False,4,5,44,False,II,Supporter,SSR,2026-07-30,42,42,44,2,5,0,0.0,0,False,0.05655,specialist,unknown,0.05655,0.05655
-72,570,아크레인저 블랙,Ark Ranger Black,Wind,,,0.066574,D,False,False,5,7,44,False,III,Attacker,SSR,2026-06-11,38,38,44,2,7,0,0.0,0,False,0.0,specialist,specialist,0.0,0.0
-73,102,맥스웰,Maxwell,Iron,,,0.063536,D,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,1,39,32,44,0,143.166667,0,False,0.359726,element_first,narrowed,0.853743,0.24334
+69,834,레이 (가칭),Rei (Tentative Name),Wind,,,0.078245,C,False,False,5,22,44,False,III,Attacker,SSR,2025-02-27,23,23,44,5,22,0,0.0,0,False,0.0,specialist,specialist,0.012146,0.0
+70,105,맥스웰 : 오디너리 미케닉,Maxwell: Ordinary Mechanic,Wind,,,0.078124,C,False,False,4,5,44,False,II,Supporter,SSR,2026-07-30,42,42,44,2,5,0,0.0,0,False,0.055862,specialist,unknown,0.055862,0.055862
+71,260,모더니아,Modernia,Fire,,,0.077775,C,False,False,5,44,44,False,III,Attacker,SSR,2023-01-01,1,1,43,29,44,0,24.166667,0,False,0.0,specialist,narrowed,1.031965,0.0
+72,570,아크레인저 블랙,Ark Ranger Black,Wind,,,0.066001,D,False,False,5,7,44,False,III,Attacker,SSR,2026-06-11,38,38,44,2,7,0,0.0,0,False,0.0,specialist,specialist,0.0,0.0
+73,102,맥스웰,Maxwell,Iron,,,0.063536,D,False,False,5,44,44,False,III,Attacker,SSR,2022-11-04,1,1,39,32,44,0,143.166667,0,False,0.359689,element_first,narrowed,0.853743,0.24334
 74,831,레이,Rei,Fire,,,0.058654,D,False,False,5,28,44,False,III,Attacker,SSR,2024-08-29,17,17,43,10,28,0,24.166667,0,False,0.006441,specialist,specialist,0.147206,0.0
 75,143,밀크 : 블루밍 바니,Milk: Blooming Bunny,Iron,,,0.0554,D,False,False,5,16,44,False,III,Attacker,SSR,2025-09-11,29,29,39,3,16,0,143.166667,0,False,0.0,specialist,specialist,0.0,0.0
 76,450,나가,Naga,Electric,,,0.048135,D,False,False,5,39,44,False,II,Supporter,SSR,2023-10-05,6,43,43,24,39,2,24.166667,0,False,2.0,generalist,faded,1.039984,0.559334
-77,431,볼륨,Volume,Wind,,,0.027861,D,False,False,5,44,44,False,I,Attacker,SSR,2022-11-04,1,1,44,32,44,0,0.0,0,False,0.173947,specialist,narrowed,0.727928,0.118222
+77,431,볼륨,Volume,Wind,,,0.027774,D,False,False,5,44,44,False,I,Attacker,SSR,2022-11-04,1,1,44,32,44,0,0.0,0,False,0.175122,specialist,narrowed,0.727928,0.118222
 78,283,로산나 : 시크 오션,Rosanna: Chic Ocean,Wind,,,0.005834,F,False,False,5,30,44,False,II,Supporter,SSR,2024-07-11,15,24,38,13,30,1,158.166667,1,True,,,specialist,0.144223,0.0
-79,412,트리나,Trina,Electric,,,0.00205,F,False,False,5,21,44,False,II,Supporter,SSR,2025-03-13,30,44,44,3,21,1,0.0,0,False,1.637073,generalist,specialist,0.000807,0.000807
+79,412,트리나,Trina,Electric,,,0.001828,F,False,False,5,21,44,False,II,Supporter,SSR,2025-03-13,30,44,44,3,21,1,0.0,0,False,1.635113,generalist,specialist,0.000807,0.000807
 80,100,라플라스,Laplace,Iron,,,0.001169,F,False,False,5,31,44,True,III,Attacker,SSR,2022-11-24,1,34,39,7,44,1,143.166667,0,False,0.0,specialist,unused,1.042144,
 81,473,라푼젤 : 생츄어리,Rapunzel: Sanctuary,Fire,,,0.000584,F,True,False,2,2,44,False,II,Supporter,SSR,2026-10-29,,,,0,2,0,,0,False,,,unknown,0.0,
 82,010,라피,Rapi,Fire,,,0.0,F,False,False,5,44,44,False,II,Attacker,SR,2022-11-04,,,,0,44,0,,0,False,,,unused,,

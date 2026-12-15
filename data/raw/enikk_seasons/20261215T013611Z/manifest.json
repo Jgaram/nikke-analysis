@@ -1,0 +1,59 @@
+{
+  "source": "enikk_seasons",
+  "run_id": "20261215T013611Z",
+  "sealed_at": "2026-12-15T01:36:13+00:00",
+  "entry_count": 3,
+  "entries": [
+    {
+      "filename": "summaries.json",
+      "url": "https://enikk.app/api/graphql",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "bcd8b16cf62ccd24ded44408ff6a2ed7ec6f01814abf4228af2593090b2447fb",
+      "bytes": 16216,
+      "fetched_at": "2026-12-15T01:36:12+00:00",
+      "meta": {
+        "kind": "summaries",
+        "digest": "bcd8b16cf62ccd24ded44408ff6a2ed7ec6f01814abf4228af2593090b2447fb",
+        "seasons": 44
+      }
+    },
+    {
+      "filename": "season-044.json",
+      "url": "https://enikk.app/api/graphql",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "c8cea8bf7b64076953ecd3cd4c4ca96c055d783b396c083a3363450d6e724cc1",
+      "bytes": 25883,
+      "fetched_at": "2026-12-15T01:36:13+00:00",
+      "meta": {
+        "kind": "season",
+        "raid": 44,
+        "lastupdated": "2026-12-14T18:27:00.000Z"
+      }
+    },
+    {
+      "filename": "damage-chart-044.json",
+      "url": "https://enikk.app/api/graphql",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "5c6f9d9461644faacc5261f3c7a5d5bc26e8beb4b35c748f86da1d858d660eef",
+      "bytes": 51555,
+      "fetched_at": "2026-12-15T01:36:13+00:00",
+      "meta": {
+        "kind": "damage_chart",
+        "raid": 44,
+        "lastupdated": "2026-12-14T18:27:00.000Z"
+      }
+    }
+  ],
+  "extra": {
+    "base_url": "https://enikk.app",
+    "full": false,
+    "seasons": 44,
+    "refreshed": [
+      44
+    ],
+    "failed": {}
+  }
+}

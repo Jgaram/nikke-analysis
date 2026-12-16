@@ -1,0 +1,47 @@
+{
+  "source": "notices_naver",
+  "run_id": "20261216T021900Z",
+  "sealed_at": "2026-12-16T02:19:03+00:00",
+  "entry_count": 2,
+  "entries": [
+    {
+      "filename": "feed/8588019.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8588019",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "5d25cc871fcfdb5a982d51fba0ff253a8a607221b3f2d21f6defd532364fe866",
+      "bytes": 16092,
+      "fetched_at": "2026-12-16T02:19:03+00:00",
+      "meta": {
+        "feed_id": "8588019",
+        "title": "챔피언 아레나 알려진 이슈 임시 수정 안내",
+        "created": "20261215214901",
+        "updated": "20261215214901",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8587519.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8587519",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "26b7ce357e2402d0c6385e152f519be8c4762e36de3180bbac432ffdd4d5ecc2",
+      "bytes": 9637,
+      "fetched_at": "2026-12-16T02:19:03+00:00",
+      "meta": {
+        "feed_id": "8587519",
+        "title": "<승리의 여신: 니케> 오케스트라 콘서트 입장 특전 안내",
+        "created": "20261215200207",
+        "updated": "20261215200207",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 2,
+    "full": false
+  }
+}

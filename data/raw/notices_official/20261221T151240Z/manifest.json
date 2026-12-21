@@ -1,0 +1,41 @@
+{
+  "source": "notices_official",
+  "run_id": "20261221T151240Z",
+  "sealed_at": "2026-12-21T15:12:52+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "detail/77bd124aa0dcca48c8aac97a0d5314ae51c7.json",
+      "url": "https://www.nikke-kr.com/newsdetail.html?content_id=77bd124aa0dcca48c8aac97a0d5314ae51c7",
+      "status": 200,
+      "content_type": "application/json;charset=utf-8",
+      "sha256": "a70948b5cfcb70c76ed0cffd9520f63166c25ef5bbdc467ec32fb272ef4d9b55",
+      "bytes": 1114926,
+      "fetched_at": "2026-12-21T15:12:52+00:00",
+      "meta": {
+        "content_id": "77bd124aa0dcca48c8aac97a0d5314ae51c7",
+        "title": "부정행위 제재 명단 안내 2026.12.21",
+        "pub_timestamp": "1797844843",
+        "columns": [
+          "NOTICE"
+        ],
+        "digest": "bb07292e88ae00b5bad68c11f1d2ad4b4b88b209726a75aef41548f4a393ab59"
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://na-community.playerinfinite.com/api/gpts.information_feeds_svr.InformationFeedsSvr",
+    "game_id": "16",
+    "language": "ko",
+    "primary_label_id": 309,
+    "secondary_label_ids": {
+      "NOTICE": 892,
+      "NEWS": 496
+    },
+    "listed": 303,
+    "fetched": 12,
+    "written": 1,
+    "full": false,
+    "notes": []
+  }
+}

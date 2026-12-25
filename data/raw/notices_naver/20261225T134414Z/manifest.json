@@ -1,0 +1,31 @@
+{
+  "source": "notices_naver",
+  "run_id": "20261225T134414Z",
+  "sealed_at": "2026-12-25T13:44:16+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "feed/8625843.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8625843",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "27d691b6b010d2ee7a5a47845b792b2769580642f880c9c0064a628cfbf29b43",
+      "bytes": 9896,
+      "fetched_at": "2026-12-25T13:44:15+00:00",
+      "meta": {
+        "feed_id": "8625843",
+        "title": " <승리의 여신: 니케> 새해 기념 특별 방송 D-2!",
+        "created": "20261225110038",
+        "updated": "20261225110038",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 1,
+    "full": false
+  }
+}

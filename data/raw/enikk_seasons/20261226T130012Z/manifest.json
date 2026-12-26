@@ -1,0 +1,29 @@
+{
+  "source": "enikk_seasons",
+  "run_id": "20261226T130012Z",
+  "sealed_at": "2026-12-26T13:00:12+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "summaries.json",
+      "url": "https://enikk.app/api/graphql",
+      "status": 200,
+      "content_type": "application/json; charset=utf-8",
+      "sha256": "ebc1d17bc932b98f4483bb654253755b4dfba4b181c36f54da5cc8dcef84c4a3",
+      "bytes": 16837,
+      "fetched_at": "2026-12-26T13:00:12+00:00",
+      "meta": {
+        "kind": "summaries",
+        "digest": "ebc1d17bc932b98f4483bb654253755b4dfba4b181c36f54da5cc8dcef84c4a3",
+        "seasons": 44
+      }
+    }
+  ],
+  "extra": {
+    "base_url": "https://enikk.app",
+    "full": false,
+    "seasons": 44,
+    "refreshed": [],
+    "failed": {}
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "source": "notices_naver",
+  "run_id": "20261227T131251Z",
+  "sealed_at": "2026-12-27T13:12:53+00:00",
+  "entry_count": 2,
+  "entries": [
+    {
+      "filename": "feed/8632363.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8632363",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "c3cc4c380d25d3cc697f24e1dc169040618a99e60c0c426390a904462510c689",
+      "bytes": 16912,
+      "fetched_at": "2026-12-27T13:12:53+00:00",
+      "meta": {
+        "feed_id": "8632363",
+        "title": "PC 런처 일부 기능에 사용된 도메인 관련 - 조치 완료 안내",
+        "created": "20261227181133",
+        "updated": "20261227181133",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8631605.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8631605",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "9933493fbd7a7a3210b638c4db67124923efaa8f9bed59882571a7dc4ebc0edc",
+      "bytes": 9747,
+      "fetched_at": "2026-12-27T13:12:53+00:00",
+      "meta": {
+        "feed_id": "8631605",
+        "title": "PC 런처 일부 기능에 사용된 도메인 관련 안내",
+        "created": "20261227130057",
+        "updated": "20261227130057",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 2,
+    "full": false
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "source": "notices_naver",
+  "run_id": "20261229T150004Z",
+  "sealed_at": "2026-12-29T15:00:07+00:00",
+  "entry_count": 4,
+  "entries": [
+    {
+      "filename": "feed/8638591.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8638591",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "44dcfd200cf3cbf3cb4e8997ba206241d54fcb53879f4e532fc5214f8c94ec5c",
+      "bytes": 49041,
+      "fetched_at": "2026-12-29T15:00:06+00:00",
+      "meta": {
+        "feed_id": "8638591",
+        "title": "한국에서 만나는 <도로시 : 갓데스 스테인드글라스 옥외광고> 안내",
+        "created": "20261229170028",
+        "updated": "20261229172504",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8632673.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8632673",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "db4c4f372c7d6b722f0a7b984fd247f5b7d1383e2201450342494ed520d5a821",
+      "bytes": 16287,
+      "fetched_at": "2026-12-29T15:00:06+00:00",
+      "meta": {
+        "feed_id": "8632673",
+        "title": "새해 기념 특별 방송 교환 코드 안내​",
+        "created": "20261227200127",
+        "updated": "20261229091721",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8632578.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8632578",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "3be1a2ba8260eb5182d66c10902fc2410782ddfa7b05395aadb697eca0cc7be3",
+      "bytes": 7299,
+      "fetched_at": "2026-12-29T15:00:06+00:00",
+      "meta": {
+        "feed_id": "8632578",
+        "title": "새해 업데이트 버전 보상 미리보기​",
+        "created": "20261227192943",
+        "updated": "20261229091639",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8632407.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8632407",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "e3238b50c2ca31e2831d4cd9d0b895e119a08b68f744f59b7763c53ee0f8531c",
+      "bytes": 9845,
+      "fetched_at": "2026-12-29T15:00:06+00:00",
+      "meta": {
+        "feed_id": "8632407",
+        "title": "<승리의 여신: 니케> 새해 기념 특별 방송 D-DAY!",
+        "created": "20261227183013",
+        "updated": "20261229091424",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 4,
+    "full": false
+  }
+}

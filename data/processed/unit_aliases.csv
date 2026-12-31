@@ -617,6 +617,12 @@ unit_id,alias,language,kind
 473,생츄어리,ko,variant_suffix
 473,ラプンツェル：サンクチュアリ,ja,full
 473,サンクチュアリ,ja,variant_suffix
+474,Dorothy: Goddess,en,full
+474,Goddess,en,variant_suffix
+474,도로시 : 갓데스,ko,full
+474,갓데스,ko,variant_suffix
+474,ドロシー：ゴッデス,ja,full
+474,ゴッデス,ja,variant_suffix
 500,Elegg,en,full
 500,일레그,ko,full
 500,エレグ,ja,full

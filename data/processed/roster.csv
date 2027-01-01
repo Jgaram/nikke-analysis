@@ -157,7 +157,7 @@ unit_id,name_en,name_ko,name_ja,rarity,burst,element,extra_elements,treasure_ele
 471,Snow White: Heavy Arms,스노우 화이트 : 헤비암즈,スノーホワイト：ヘビーアームズ,SSR,III,Water,,,Pilgrim,Attacker,Sniper Rifle,Goddess,1,Snow White,,,,2025-12-31,2026-01-01,2026-01-01T00:00:00+09:00,patchnote,high,,1,1,1
 472,Scarlet: Goddeath,홍련 : 신살,紅蓮：神殺,SSR,III,Fire,,,Pilgrim,Attacker,Assault Rifle,Goddess,1,Scarlet,,,,2026-11-05,2026-11-05,2026-11-05T05:00:00+09:00,patchnote,high,,1,1,1
 473,Rapunzel: Sanctuary,라푼젤 : 생츄어리,ラプンツェル：サンクチュアリ,SSR,II,Fire,,,Pilgrim,Supporter,Rocket Launcher,Goddess,1,Rapunzel,,,,2026-10-29,2026-10-29,2026-10-29T00:00:00+09:00,patchnote,high,,1,1,1
-474,Dorothy: Goddess,도로시 : 갓데스,ドロシー：ゴッデス,,,,,,,,,,1,Dorothy,,,,,2027-01-01,2027-01-01T00:00:00+09:00,patchnote,high,,1,0,0
+474,Dorothy: Goddess,도로시 : 갓데스,ドロシー：ゴッデス,SSR,II,Water,,,Pilgrim,Supporter,Sub Machine Gun,Goddess,1,Dorothy,,,,,2027-01-01,2027-01-01T00:00:00+09:00,patchnote,high,,1,0,1
 500,Elegg,일레그,エレグ,SSR,II,Electric,,,Missilis Industry,Supporter,Machine Gun,Electric Shock,0,Elegg,,,,2024-02-22,2024-02-22,2024-02-22T00:00:00+09:00,patchnote,high,,1,1,1
 501,Trony,트로니,トロニー,SSR,III,Fire,,,Missilis Industry,Attacker,Sniper Rifle,Electric Shock,0,Trony,,,,2024-05-16,2024-05-16,2024-05-16T00:00:00+09:00,patchnote,high,,1,1,1
 502,Elegg: Boom and Shock,일레그 : 붐 앤 쇼크,エレグ：ブーム・アンド・ショック,SSR,III,Water,,,Missilis Industry,Attacker,Machine Gun,Electric Shock,1,Elegg,,,,2025-07-24,2025-07-24,2025-07-24T05:00:00+09:00,patchnote,high,,1,1,1

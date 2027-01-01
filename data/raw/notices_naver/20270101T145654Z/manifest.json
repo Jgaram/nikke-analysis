@@ -1,0 +1,47 @@
+{
+  "source": "notices_naver",
+  "run_id": "20270101T145654Z",
+  "sealed_at": "2027-01-01T14:56:56+00:00",
+  "entry_count": 2,
+  "entries": [
+    {
+      "filename": "feed/8649301.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8649301",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "b0eb1303524ac4e34ed8194b88bfc9df67859679e1f74d6ae521eb0d8a16cf0c",
+      "bytes": 13779,
+      "fetched_at": "2027-01-01T14:56:56+00:00",
+      "meta": {
+        "feed_id": "8649301",
+        "title": "<승리의 여신: 니케> 2027 디렉터 새해 인사",
+        "created": "20270101140027",
+        "updated": "20270101140027",
+        "board_id": 11
+      }
+    },
+    {
+      "filename": "feed/8648935.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8648935",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "09ad3c5bac262b41a64b17df5d34a4aeb5f8868f4608ee38621b54d76c63ea3e",
+      "bytes": 9954,
+      "fetched_at": "2027-01-01T14:56:56+00:00",
+      "meta": {
+        "feed_id": "8648935",
+        "title": "새해맞이 특별 보상",
+        "created": "20270101130026",
+        "updated": "20270101130026",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 2,
+    "full": false
+  }
+}

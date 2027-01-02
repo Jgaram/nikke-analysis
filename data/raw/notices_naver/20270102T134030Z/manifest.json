@@ -1,0 +1,31 @@
+{
+  "source": "notices_naver",
+  "run_id": "20270102T134030Z",
+  "sealed_at": "2027-01-02T13:40:33+00:00",
+  "entry_count": 1,
+  "entries": [
+    {
+      "filename": "feed/8652943.json",
+      "url": "https://game.naver.com/lounge/nikke/board/detail/8652943",
+      "status": 200,
+      "content_type": "application/json",
+      "sha256": "3ea7cc3dfc644f5c805fb6e2d9379ba9f63989ce934ce3f384fcc2d3011ae61b",
+      "bytes": 8847,
+      "fetched_at": "2027-01-02T13:40:32+00:00",
+      "meta": {
+        "feed_id": "8652943",
+        "title": "구글 플레이 스토어 매출 1위 기념 보상 안내",
+        "created": "20270102135015",
+        "updated": "20270102135015",
+        "board_id": 11
+      }
+    }
+  ],
+  "extra": {
+    "api": "https://comm-api.game.naver.com/nng_main/v1/community/lounge/nikke/feed",
+    "board_id": 11,
+    "listed": 50,
+    "written": 1,
+    "full": false
+  }
+}
